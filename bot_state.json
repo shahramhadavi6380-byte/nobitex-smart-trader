@@ -71,8 +71,8 @@
       "created": 1795948614,
       "alerts": [],
       "price_mismatch": true,
-      "last_price": 919250.0,
-      "last_checked": 1795948679
+      "last_price": 912810.0,
+      "last_checked": 1795951296
     },
     {
       "symbol": "XAUTIRT",
@@ -143,8 +143,8 @@
       "created": 1795948617,
       "alerts": [],
       "price_mismatch": true,
-      "last_price": 11171183180.0,
-      "last_checked": 1795948681
+      "last_price": 11150000000.0,
+      "last_checked": 1795951296
     },
     {
       "symbol": "BTCIRT",
@@ -215,8 +215,8 @@
       "created": 1795948607,
       "alerts": [],
       "price_mismatch": true,
-      "last_price": 179825689930.0,
-      "last_checked": 1795948682
+      "last_price": 180000000290.0,
+      "last_checked": 1795951296
     },
     {
       "symbol": "BNBIRT",
@@ -287,8 +287,8 @@
       "created": 1795948624,
       "alerts": [],
       "price_mismatch": true,
-      "last_price": 1663818110.0,
-      "last_checked": 1795948683
+      "last_price": 1684157840.0,
+      "last_checked": 1795951296
     },
     {
       "symbol": "XRPIRT",
@@ -358,11 +358,11 @@
       "created": 1795948626,
       "alerts": [],
       "price_mismatch": true,
-      "last_price": 2819580.0,
-      "last_checked": 1795948685
+      "last_price": 2818810.0,
+      "last_checked": 1795951296
     }
   ],
-  "last_monitor": 1795948685,
+  "last_monitor": 1795951296,
   "last_scan_markets": 470,
   "last_scan_candidates": 0,
   "last_scan_screened": 463,
