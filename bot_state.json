@@ -70,8 +70,8 @@
       "created": 1795980875,
       "alerts": [],
       "price_mismatch": true,
-      "last_price": 4999171870.0,
-      "last_checked": 1795989050
+      "last_price": 5024000000.0,
+      "last_checked": 1795991464
     },
     {
       "symbol": "XAUTIRT",
@@ -142,8 +142,8 @@
       "created": 1795980869,
       "alerts": [],
       "price_mismatch": true,
-      "last_price": 11143800010.0,
-      "last_checked": 1795989050
+      "last_price": 11130022340.0,
+      "last_checked": 1795991464
     },
     {
       "symbol": "SOLIRT",
@@ -214,8 +214,8 @@
       "created": 1795980897,
       "alerts": [],
       "price_mismatch": true,
-      "last_price": 215181220.0,
-      "last_checked": 1795989050
+      "last_price": 215020200.0,
+      "last_checked": 1795991464
     },
     {
       "symbol": "BTCIRT",
@@ -286,8 +286,8 @@
       "created": 1795980863,
       "alerts": [],
       "price_mismatch": true,
-      "last_price": 180340000210.0,
-      "last_checked": 1795989050
+      "last_price": 181590010020.0,
+      "last_checked": 1795991464
     },
     {
       "symbol": "TRXIRT",
@@ -356,11 +356,11 @@
       "created": 1795980872,
       "alerts": [],
       "price_mismatch": true,
-      "last_price": 916150.0,
-      "last_checked": 1795989050
+      "last_price": 920370.0,
+      "last_checked": 1795991464
     }
   ],
-  "last_monitor": 1795989050,
+  "last_monitor": 1795991464,
   "last_scan_markets": 470,
   "last_scan_candidates": 0,
   "last_scan_screened": 463,
