@@ -71,8 +71,8 @@
       "created": 1796014456,
       "alerts": [],
       "price_mismatch": true,
-      "last_price": 2855010.0,
-      "last_checked": 1796014509
+      "last_price": 2867470.0,
+      "last_checked": 1796018095
     },
     {
       "symbol": "USDCUSDT",
@@ -83,7 +83,7 @@
       "raw_score": 75,
       "rank": 88.2,
       "classification": "WATCH",
-      "status": "WAITING",
+      "status": "ENTRY_ZONE_ALERTED",
       "spread": 0.14996250937264033,
       "price_at_scan": 1.001,
       "entry_low": 1.0001,
@@ -144,8 +144,10 @@
       "created": 1796014492,
       "alerts": [],
       "price_mismatch": false,
-      "last_price": 0.9995,
-      "last_checked": 1796014509
+      "last_price": 1.001,
+      "last_checked": 1796018095,
+      "entry_alert_price": 1.001,
+      "last_alert_time": 1796018097
     },
     {
       "symbol": "BTCIRT",
@@ -216,8 +218,8 @@
       "created": 1796014437,
       "alerts": [],
       "price_mismatch": true,
-      "last_price": 182120085000.0,
-      "last_checked": 1796014510
+      "last_price": 181148140100.0,
+      "last_checked": 1796018097
     },
     {
       "symbol": "TRXIRT",
@@ -287,8 +289,8 @@
       "created": 1796014444,
       "alerts": [],
       "price_mismatch": true,
-      "last_price": 914140.0,
-      "last_checked": 1796014512
+      "last_price": 922750.0,
+      "last_checked": 1796018097
     },
     {
       "symbol": "BICOUSDT",
@@ -360,12 +362,12 @@
       "alerts": [],
       "price_mismatch": false,
       "entry_alert_price": 0.01157,
-      "last_price": 0.01157,
-      "last_checked": 1796014512,
+      "last_price": 0.0113,
+      "last_checked": 1796018097,
       "last_alert_time": 1796014513
     }
   ],
-  "last_monitor": 1796014513,
+  "last_monitor": 1796018097,
   "last_scan_markets": 470,
   "last_scan_candidates": 0,
   "last_scan_screened": 463,
