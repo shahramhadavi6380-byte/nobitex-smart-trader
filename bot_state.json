@@ -71,8 +71,8 @@
       "created": 1795997276,
       "alerts": [],
       "price_mismatch": true,
-      "last_price": 11185500080.0,
-      "last_checked": 1795997342
+      "last_price": 11186459310.0,
+      "last_checked": 1796000962
     },
     {
       "symbol": "USDCUSDT",
@@ -143,7 +143,7 @@
       "price_mismatch": false,
       "entry_alert_price": 1.001,
       "last_price": 1.001,
-      "last_checked": 1795997342,
+      "last_checked": 1796000962,
       "last_alert_time": 1795997343
     },
     {
@@ -214,8 +214,8 @@
       "created": 1795997274,
       "alerts": [],
       "price_mismatch": true,
-      "last_price": 182040147420.0,
-      "last_checked": 1795997345
+      "last_price": 182343830740.0,
+      "last_checked": 1796000962
     },
     {
       "symbol": "BNBIRT",
@@ -285,8 +285,8 @@
       "created": 1795997288,
       "alerts": [],
       "price_mismatch": true,
-      "last_price": 1690115720.0,
-      "last_checked": 1795997346
+      "last_price": 1693674970.0,
+      "last_checked": 1796000962
     },
     {
       "symbol": "DOGEIRT",
@@ -356,11 +356,11 @@
       "created": 1795997293,
       "alerts": [],
       "price_mismatch": true,
-      "last_price": 174969.0,
-      "last_checked": 1795997347
+      "last_price": 174414.0,
+      "last_checked": 1796000962
     }
   ],
-  "last_monitor": 1795997347,
+  "last_monitor": 1796000962,
   "last_scan_markets": 470,
   "last_scan_candidates": 0,
   "last_scan_screened": 463,
