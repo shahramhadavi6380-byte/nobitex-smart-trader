@@ -71,8 +71,8 @@
       "alerts": [],
       "price_mismatch": false,
       "entry_alert_price": 2.288,
-      "last_price": 2.288,
-      "last_checked": 1797537376,
+      "last_price": 2.35,
+      "last_checked": 1797548874,
       "last_alert_time": 1797537378
     },
     {
@@ -143,8 +143,8 @@
       "created": 1797537330,
       "alerts": [],
       "price_mismatch": true,
-      "last_price": 2255750.0,
-      "last_checked": 1797537379
+      "last_price": 2259470.0,
+      "last_checked": 1797548874
     },
     {
       "symbol": "HMSTRUSDT",
@@ -215,8 +215,8 @@
       "alerts": [],
       "price_mismatch": false,
       "entry_alert_price": 9.85e-05,
-      "last_price": 9.85e-05,
-      "last_checked": 1797537379,
+      "last_price": 9.89e-05,
+      "last_checked": 1797548874,
       "last_alert_time": 1797537381
     },
     {
@@ -289,8 +289,8 @@
       "alerts": [],
       "price_mismatch": false,
       "entry_alert_price": 3.8914,
-      "last_price": 3.8914,
-      "last_checked": 1797537381,
+      "last_price": 3.8247,
+      "last_checked": 1797548874,
       "last_alert_time": 1797537382
     },
     {
@@ -360,11 +360,11 @@
       "created": 1797537305,
       "alerts": [],
       "price_mismatch": true,
-      "last_price": 948.11,
-      "last_checked": 1797537384
+      "last_price": 936.38,
+      "last_checked": 1797548874
     }
   ],
-  "last_monitor": 1797537384,
+  "last_monitor": 1797548874,
   "last_scan_markets": 490,
   "last_scan_candidates": 0,
   "last_scan_screened": 481,
