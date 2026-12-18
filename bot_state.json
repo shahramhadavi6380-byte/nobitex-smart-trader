@@ -69,8 +69,8 @@
       "created": 1797622460,
       "alerts": [],
       "price_mismatch": true,
-      "last_price": 138798.0,
-      "last_checked": 1797622518
+      "last_price": 139849.0,
+      "last_checked": 1797634657
     },
     {
       "symbol": "TRXIRT",
@@ -138,8 +138,8 @@
       "created": 1797622463,
       "alerts": [],
       "price_mismatch": true,
-      "last_price": 821880.0,
-      "last_checked": 1797622520
+      "last_price": 821680.0,
+      "last_checked": 1797634657
     },
     {
       "symbol": "EGLDIRT",
@@ -210,8 +210,8 @@
       "created": 1797622465,
       "alerts": [],
       "price_mismatch": true,
-      "last_price": 7205730.0,
-      "last_checked": 1797622521
+      "last_price": 7231010.0,
+      "last_checked": 1797634657
     },
     {
       "symbol": "XRPIRT",
@@ -281,8 +281,8 @@
       "created": 1797622475,
       "alerts": [],
       "price_mismatch": true,
-      "last_price": 2254250.0,
-      "last_checked": 1797622523
+      "last_price": 2250380.0,
+      "last_checked": 1797634657
     },
     {
       "symbol": "SOLUSDT",
@@ -353,12 +353,12 @@
       "alerts": [],
       "price_mismatch": false,
       "entry_alert_price": 57.873,
-      "last_price": 57.873,
-      "last_checked": 1797622523,
+      "last_price": 57.999,
+      "last_checked": 1797634657,
       "last_alert_time": 1797622524
     }
   ],
-  "last_monitor": 1797622524,
+  "last_monitor": 1797634657,
   "last_scan_markets": 490,
   "last_scan_candidates": 0,
   "last_scan_screened": 481,
