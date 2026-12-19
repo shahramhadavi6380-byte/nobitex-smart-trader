@@ -70,8 +70,8 @@
       "created": 1797702062,
       "alerts": [],
       "price_mismatch": true,
-      "last_price": 831680.0,
-      "last_checked": 1797702124
+      "last_price": 828990.0,
+      "last_checked": 1797712153
     },
     {
       "symbol": "PUMPIRT",
@@ -142,8 +142,8 @@
       "created": 1797702076,
       "alerts": [],
       "price_mismatch": true,
-      "last_price": 8335.7,
-      "last_checked": 1797702125
+      "last_price": 8343.1,
+      "last_checked": 1797712153
     },
     {
       "symbol": "ZILIRT",
@@ -214,8 +214,8 @@
       "created": 1797702069,
       "alerts": [],
       "price_mismatch": true,
-      "last_price": 2630.0,
-      "last_checked": 1797702127
+      "last_price": 2690.0,
+      "last_checked": 1797712153
     },
     {
       "symbol": "DOGEIRT",
@@ -284,8 +284,8 @@
       "created": 1797702059,
       "alerts": [],
       "price_mismatch": true,
-      "last_price": 143936.0,
-      "last_checked": 1797702128
+      "last_price": 144370.0,
+      "last_checked": 1797712153
     },
     {
       "symbol": "XRPIRT",
@@ -353,11 +353,11 @@
       "created": 1797702066,
       "alerts": [],
       "price_mismatch": true,
-      "last_price": 2297890.0,
-      "last_checked": 1797702130
+      "last_price": 2299000.0,
+      "last_checked": 1797712153
     }
   ],
-  "last_monitor": 1797702130,
+  "last_monitor": 1797712153,
   "last_scan_markets": 490,
   "last_scan_candidates": 0,
   "last_scan_screened": 481,
