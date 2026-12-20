@@ -70,8 +70,8 @@
       "created": 1797789852,
       "alerts": [],
       "price_mismatch": true,
-      "last_price": 174613040.0,
-      "last_checked": 1797789904
+      "last_price": 174523630.0,
+      "last_checked": 1797800430
     },
     {
       "symbol": "DOGEIRT",
@@ -140,8 +140,8 @@
       "created": 1797789844,
       "alerts": [],
       "price_mismatch": true,
-      "last_price": 144600.0,
-      "last_checked": 1797789906
+      "last_price": 143210.0,
+      "last_checked": 1797800430
     },
     {
       "symbol": "ETHIRT",
@@ -211,8 +211,8 @@
       "created": 1797789835,
       "alerts": [],
       "price_mismatch": true,
-      "last_price": 4505000110.0,
-      "last_checked": 1797789908
+      "last_price": 4492774680.0,
+      "last_checked": 1797800430
     },
     {
       "symbol": "EGLDIRT",
@@ -283,8 +283,8 @@
       "created": 1797789861,
       "alerts": [],
       "price_mismatch": true,
-      "last_price": 8143590.0,
-      "last_checked": 1797789909
+      "last_price": 7908350.0,
+      "last_checked": 1797800430
     },
     {
       "symbol": "GRAMIRT",
@@ -354,11 +354,11 @@
       "created": 1797789854,
       "alerts": [],
       "price_mismatch": true,
-      "last_price": 2231110.0,
-      "last_checked": 1797789911
+      "last_price": 2220000.0,
+      "last_checked": 1797800430
     }
   ],
-  "last_monitor": 1797789911,
+  "last_monitor": 1797800430,
   "last_scan_markets": 490,
   "last_scan_candidates": 0,
   "last_scan_screened": 481,
