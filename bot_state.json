@@ -70,8 +70,8 @@
       "created": 1797722705,
       "alerts": [],
       "price_mismatch": true,
-      "last_price": 145929.0,
-      "last_checked": 1797722772
+      "last_price": 145580.0,
+      "last_checked": 1797731915
     },
     {
       "symbol": "ETHIRT",
@@ -142,8 +142,8 @@
       "created": 1797722700,
       "alerts": [],
       "price_mismatch": true,
-      "last_price": 4540000000.0,
-      "last_checked": 1797722774
+      "last_price": 4553611800.0,
+      "last_checked": 1797731915
     },
     {
       "symbol": "PUMPIRT",
@@ -214,8 +214,8 @@
       "created": 1797722726,
       "alerts": [],
       "price_mismatch": true,
-      "last_price": 8482.3,
-      "last_checked": 1797722775
+      "last_price": 8430.0,
+      "last_checked": 1797731915
     },
     {
       "symbol": "ADAUSDT",
@@ -283,12 +283,14 @@
         "MACD صعودی"
       ],
       "created": 1797722767,
-      "alerts": [],
+      "alerts": [
+        "SL_TOUCHED"
+      ],
       "price_mismatch": false,
       "entry_alert_price": 0.1336,
-      "last_price": 0.1336,
-      "last_checked": 1797722775,
-      "last_alert_time": 1797722777
+      "last_price": 0.1325,
+      "last_checked": 1797731915,
+      "last_alert_time": 1797731917
     },
     {
       "symbol": "ZECIRT",
@@ -358,11 +360,11 @@
       "created": 1797722703,
       "alerts": [],
       "price_mismatch": true,
-      "last_price": 1982255830.0,
-      "last_checked": 1797722778
+      "last_price": 1953025840.0,
+      "last_checked": 1797731917
     }
   ],
-  "last_monitor": 1797722778,
+  "last_monitor": 1797731917,
   "last_scan_markets": 490,
   "last_scan_candidates": 0,
   "last_scan_screened": 481,
