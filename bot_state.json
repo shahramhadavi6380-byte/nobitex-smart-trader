@@ -69,8 +69,8 @@
       "created": 1797977041,
       "alerts": [],
       "price_mismatch": true,
-      "last_price": 1352219090.0,
-      "last_checked": 1797977098
+      "last_price": 1315000000.0,
+      "last_checked": 1797990877
     },
     {
       "symbol": "DOGEIRT",
@@ -140,8 +140,8 @@
       "created": 1797977036,
       "alerts": [],
       "price_mismatch": true,
-      "last_price": 149562.0,
-      "last_checked": 1797977099
+      "last_price": 144235.0,
+      "last_checked": 1797990877
     },
     {
       "symbol": "SOLIRT",
@@ -210,8 +210,8 @@
       "created": 1797977053,
       "alerts": [],
       "price_mismatch": true,
-      "last_price": 178350000.0,
-      "last_checked": 1797977101
+      "last_price": 170492080.0,
+      "last_checked": 1797990877
     },
     {
       "symbol": "BANKIRT",
@@ -280,8 +280,8 @@
       "created": 1797977020,
       "alerts": [],
       "price_mismatch": true,
-      "last_price": 39040.0,
-      "last_checked": 1797977102
+      "last_price": 39400.0,
+      "last_checked": 1797990877
     },
     {
       "symbol": "ETHIRT",
@@ -350,11 +350,11 @@
       "created": 1797977025,
       "alerts": [],
       "price_mismatch": true,
-      "last_price": 4526866870.0,
-      "last_checked": 1797977104
+      "last_price": 4400000010.0,
+      "last_checked": 1797990877
     }
   ],
-  "last_monitor": 1797977104,
+  "last_monitor": 1797990877,
   "last_scan_markets": 496,
   "last_scan_candidates": 0,
   "last_scan_screened": 479,
