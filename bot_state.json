@@ -72,8 +72,8 @@
       "alerts": [],
       "price_mismatch": false,
       "entry_alert_price": 454.672,
-      "last_price": 454.672,
-      "last_checked": 1798059522,
+      "last_price": 453.0926,
+      "last_checked": 1798073821,
       "last_alert_time": 1798059523
     },
     {
@@ -146,8 +146,8 @@
       "created": 1798059466,
       "alerts": [],
       "price_mismatch": true,
-      "last_price": 827750.0,
-      "last_checked": 1798059524
+      "last_price": 828950.0,
+      "last_checked": 1798073821
     },
     {
       "symbol": "XRPIRT",
@@ -218,8 +218,8 @@
       "created": 1798059470,
       "alerts": [],
       "price_mismatch": true,
-      "last_price": 2246000.0,
-      "last_checked": 1798059526
+      "last_price": 2247060.0,
+      "last_checked": 1798073821
     },
     {
       "symbol": "BANKIRT",
@@ -289,7 +289,7 @@
       "alerts": [],
       "price_mismatch": true,
       "last_price": 36730.0,
-      "last_checked": 1798059527
+      "last_checked": 1798073821
     },
     {
       "symbol": "ZECIRT",
@@ -360,11 +360,11 @@
       "created": 1798059455,
       "alerts": [],
       "price_mismatch": true,
-      "last_price": 2119000000.0,
-      "last_checked": 1798059528
+      "last_price": 2057434020.0,
+      "last_checked": 1798073821
     }
   ],
-  "last_monitor": 1798059528,
+  "last_monitor": 1798073821,
   "last_scan_markets": 496,
   "last_scan_candidates": 0,
   "last_scan_screened": 485,
