@@ -70,8 +70,8 @@
       "created": 1798143619,
       "alerts": [],
       "price_mismatch": true,
-      "last_price": 838980.0,
-      "last_checked": 1798143667
+      "last_price": 834000.0,
+      "last_checked": 1798157716
     },
     {
       "symbol": "BNBUSDT",
@@ -140,8 +140,8 @@
       "alerts": [],
       "price_mismatch": false,
       "entry_alert_price": 457.9469,
-      "last_price": 457.9469,
-      "last_checked": 1798143667,
+      "last_price": 464.0,
+      "last_checked": 1798157716,
       "last_alert_time": 1798143669
     },
     {
@@ -212,8 +212,8 @@
       "created": 1798143609,
       "alerts": [],
       "price_mismatch": true,
-      "last_price": 187740.0,
-      "last_checked": 1798143670
+      "last_price": 190940.0,
+      "last_checked": 1798157716
     },
     {
       "symbol": "HOMEIRT",
@@ -283,8 +283,8 @@
       "created": 1798143621,
       "alerts": [],
       "price_mismatch": true,
-      "last_price": 24500.0,
-      "last_checked": 1798143672
+      "last_price": 23650.0,
+      "last_checked": 1798157716
     },
     {
       "symbol": "XRPIRT",
@@ -353,11 +353,11 @@
       "created": 1798143607,
       "alerts": [],
       "price_mismatch": true,
-      "last_price": 2320710.0,
-      "last_checked": 1798143673
+      "last_price": 2357370.0,
+      "last_checked": 1798157716
     }
   ],
-  "last_monitor": 1798143673,
+  "last_monitor": 1798157716,
   "last_scan_markets": 496,
   "last_scan_candidates": 0,
   "last_scan_screened": 485,
