@@ -68,8 +68,8 @@
       "created": 1798302054,
       "alerts": [],
       "price_mismatch": true,
-      "last_price": 141080.0,
-      "last_checked": 1798302121
+      "last_price": 136130.0,
+      "last_checked": 1798315670
     },
     {
       "symbol": "TRXIRT",
@@ -138,8 +138,8 @@
       "created": 1798302061,
       "alerts": [],
       "price_mismatch": true,
-      "last_price": 836530.0,
-      "last_checked": 1798302122
+      "last_price": 836000.0,
+      "last_checked": 1798315670
     },
     {
       "symbol": "NOTIRT",
@@ -210,8 +210,8 @@
       "created": 1798302066,
       "alerts": [],
       "price_mismatch": true,
-      "last_price": 859.99,
-      "last_checked": 1798302124
+      "last_price": 851.0,
+      "last_checked": 1798315670
     },
     {
       "symbol": "BTCIRT",
@@ -281,8 +281,8 @@
       "created": 1798302044,
       "alerts": [],
       "price_mismatch": true,
-      "last_price": 143419999990.0,
-      "last_checked": 1798302125
+      "last_price": 143850107880.0,
+      "last_checked": 1798315670
     },
     {
       "symbol": "ETHIRT",
@@ -352,11 +352,11 @@
       "created": 1798302052,
       "alerts": [],
       "price_mismatch": true,
-      "last_price": 4589917250.0,
-      "last_checked": 1798302127
+      "last_price": 4595030010.0,
+      "last_checked": 1798315670
     }
   ],
-  "last_monitor": 1798302127,
+  "last_monitor": 1798315670,
   "last_scan_markets": 496,
   "last_scan_candidates": 0,
   "last_scan_screened": 485,
