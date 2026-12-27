@@ -69,8 +69,8 @@
       "created": 1798328651,
       "alerts": [],
       "price_mismatch": true,
-      "last_price": 13870.0,
-      "last_checked": 1798328721
+      "last_price": 12380.0,
+      "last_checked": 1798339766
     },
     {
       "symbol": "NOTIRT",
@@ -141,8 +141,8 @@
       "created": 1798328659,
       "alerts": [],
       "price_mismatch": true,
-      "last_price": 863.0,
-      "last_checked": 1798328723
+      "last_price": 846.0,
+      "last_checked": 1798339766
     },
     {
       "symbol": "ZILIRT",
@@ -209,8 +209,8 @@
       "created": 1798328671,
       "alerts": [],
       "price_mismatch": true,
-      "last_price": 3030.0,
-      "last_checked": 1798328724
+      "last_price": 2980.0,
+      "last_checked": 1798339766
     },
     {
       "symbol": "NEARUSDT",
@@ -281,12 +281,12 @@
       "alerts": [],
       "price_mismatch": false,
       "entry_alert_price": 2.256,
-      "last_price": 2.256,
-      "last_checked": 1798328724,
+      "last_price": 2.24,
+      "last_checked": 1798339766,
       "last_alert_time": 1798328726
     }
   ],
-  "last_monitor": 1798328726,
+  "last_monitor": 1798339766,
   "last_scan_markets": 496,
   "last_scan_candidates": 0,
   "last_scan_screened": 485,
