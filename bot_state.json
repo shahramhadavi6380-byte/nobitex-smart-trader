@@ -70,8 +70,8 @@
       "created": 1798405279,
       "alerts": [],
       "price_mismatch": true,
-      "last_price": 1369995230.0,
-      "last_checked": 1798405323
+      "last_price": 1362116110.0,
+      "last_checked": 1798417238
     },
     {
       "symbol": "XRPIRT",
@@ -141,8 +141,8 @@
       "created": 1798405276,
       "alerts": [],
       "price_mismatch": true,
-      "last_price": 2330760.0,
-      "last_checked": 1798405325
+      "last_price": 2306800.0,
+      "last_checked": 1798417238
     },
     {
       "symbol": "DOGEIRT",
@@ -212,8 +212,8 @@
       "created": 1798405267,
       "alerts": [],
       "price_mismatch": true,
-      "last_price": 143447.0,
-      "last_checked": 1798405326
+      "last_price": 141001.0,
+      "last_checked": 1798417238
     },
     {
       "symbol": "SOLUSDT",
@@ -281,12 +281,14 @@
         "EMA20 بالای EMA50"
       ],
       "created": 1798405289,
-      "alerts": [],
+      "alerts": [
+        "SL_TOUCHED"
+      ],
       "price_mismatch": false,
       "entry_alert_price": 60.385,
-      "last_price": 60.385,
-      "last_checked": 1798405326,
-      "last_alert_time": 1798405328
+      "last_price": 59.609,
+      "last_checked": 1798417238,
+      "last_alert_time": 1798417239
     },
     {
       "symbol": "BTCIRT",
@@ -355,11 +357,11 @@
       "created": 1798405240,
       "alerts": [],
       "price_mismatch": true,
-      "last_price": 145110000000.0,
-      "last_checked": 1798405329
+      "last_price": 143891122180.0,
+      "last_checked": 1798417239
     }
   ],
-  "last_monitor": 1798405329,
+  "last_monitor": 1798417239,
   "last_scan_markets": 496,
   "last_scan_candidates": 0,
   "last_scan_screened": 485,
